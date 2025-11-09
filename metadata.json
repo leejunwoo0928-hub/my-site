@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Korean Inbound Flight Analyzer",
+  "description": "An application to visualize inbound international flight data to major South Korean airports. Users can select an arrival airport and a date range to generate and display flight origins on an interactive world map, with the volume of flights represented by the size of the origin point.",
+  "requestFramePermissions": []
+}
